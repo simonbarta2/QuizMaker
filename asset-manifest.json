@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/QuizMaker/static/css/main.34aa314c.css",
-    "main.js": "/QuizMaker/static/js/main.437bb802.js",
+    "main.css": "/QuizMaker/static/css/main.0cc26313.css",
+    "main.js": "/QuizMaker/static/js/main.950e86a8.js",
     "static/js/488.e565ba32.chunk.js": "/QuizMaker/static/js/488.e565ba32.chunk.js",
     "index.html": "/QuizMaker/index.html",
-    "main.34aa314c.css.map": "/QuizMaker/static/css/main.34aa314c.css.map",
-    "main.437bb802.js.map": "/QuizMaker/static/js/main.437bb802.js.map",
+    "main.0cc26313.css.map": "/QuizMaker/static/css/main.0cc26313.css.map",
+    "main.950e86a8.js.map": "/QuizMaker/static/js/main.950e86a8.js.map",
     "488.e565ba32.chunk.js.map": "/QuizMaker/static/js/488.e565ba32.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.34aa314c.css",
-    "static/js/main.437bb802.js"
+    "static/css/main.0cc26313.css",
+    "static/js/main.950e86a8.js"
   ]
 }
