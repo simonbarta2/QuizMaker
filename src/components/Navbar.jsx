@@ -33,8 +33,10 @@ export default function Navbar({ currentPage, onNavigate, darkMode, onToggleThem
             type="button"
             className="nav-link"
             onClick={onToggleTheme}
+            title={darkMode ? 'Přepnout na světlý motiv' : 'Přepnout na tmavý motiv'}
           >
             {darkMode ? <Sun size={18} /> : <Moon size={18} />}
+            <span>{darkMode ? 'Světlý motiv' : 'Tmavý motiv'}</span>
           </button>
         </nav>
       </div>
